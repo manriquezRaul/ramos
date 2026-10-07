@@ -1,0 +1,104 @@
+{
+  "terrenos": [
+    {
+      "id": 1,
+      "nombre": "Terreno 1",
+      "papas_hectareas": 20,
+      "manzanos_cantidad": 100,
+      "alfalfa_hectareas": 25,
+      "vacas": 2500,
+      "ovejas": 110,
+      "ciervos": 15
+    },
+    {
+      "id": 2,
+      "nombre": "Terreno 2",
+      "papas_hectareas": 15,
+      "manzanos_cantidad": 80,
+      "alfalfa_hectareas": 0,
+      "vacas": 120,
+      "ovejas": 60,
+      "ciervos": 0
+    },
+    {
+      "id": 3,
+      "nombre": "Terreno 3",
+      "papas_hectareas": 0,
+      "manzanos_cantidad": 150,
+      "alfalfa_hectareas": 30,
+      "vacas": 200,
+      "ovejas": 0,
+      "ciervos": 12
+    },
+    {
+      "id": 4,
+      "nombre": "Terreno 4",
+      "papas_hectareas": 35,
+      "manzanos_cantidad": 0,
+      "alfalfa_hectareas": 20,
+      "vacas": 0,
+      "ovejas": 180,
+      "ciervos": 0
+    },
+    {
+      "id": 5,
+      "nombre": "Terreno 5",
+      "papas_hectareas": 10,
+      "manzanos_cantidad": 60,
+      "alfalfa_hectareas": 15,
+      "vacas": 85,
+      "ovejas": 40,
+      "ciervos": 8
+    },
+    {
+      "id": 6,
+      "nombre": "Terreno 6",
+      "papas_hectareas": 0,
+      "manzanos_cantidad": 0,
+      "alfalfa_hectareas": 45,
+      "vacas": 300,
+      "ovejas": 150,
+      "ciervos": 0
+    },
+    {
+      "id": 7,
+      "nombre": "Terreno 7",
+      "papas_hectareas": 25,
+      "manzanos_cantidad": 200,
+      "alfalfa_hectareas": 10,
+      "vacas": 0,
+      "ovejas": 75,
+      "ciervos": 20
+    },
+    {
+      "id": 8,
+      "nombre": "Terreno 8",
+      "papas_hectareas": 18,
+      "manzanos_cantidad": 0,
+      "alfalfa_hectareas": 0,
+      "vacas": 90,
+      "ovejas": 0,
+      "ciervos": 5
+    },
+    {
+      "id": 9,
+      "nombre": "Terreno 9",
+      "papas_hectareas": 0,
+      "manzanos_cantidad": 120,
+      "alfalfa_hectareas": 22,
+      "vacas": 160,
+      "ovejas": 95,
+      "ciervos": 0
+    },
+    {
+      "id": 10,
+      "nombre": "Terreno 10",
+      "papas_hectareas": 40,
+      "manzanos_cantidad": 250,
+      "alfalfa_hectareas": 35,
+      "vacas": 400,
+      "ovejas": 200,
+      "ciervos": 30
+    }
+  ]
+}   
