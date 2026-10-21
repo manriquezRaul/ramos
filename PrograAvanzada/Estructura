@@ -1,0 +1,1 @@
+¿Buscas por ID/Clave? $\rightarrow$ Diccionario (tabla_hash)¿Buscas el máximo/mínimo constante? $\rightarrow$ Heap (heapq)¿Invertir orden / deshacer? $\rightarrow$ Pila (.append() / .pop())¿Punteros y nodos explícitos? $\rightarrow$ Clase Nodo¿Recorrer por índice / secuencial? $\rightarrow$ Array / Lista de Python¿Validar reglas estrictas o entradas? $\rightarrow$ ADT con assert

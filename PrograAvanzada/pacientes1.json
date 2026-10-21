@@ -1,0 +1,64 @@
+{
+  "pacientes": [
+    {
+      "id": 101,
+      "nombre": "Ana",
+      "prioridad": 3
+    },
+    {
+      "id": 102,
+      "nombre": "Carlos",
+      "prioridad": 5
+    },
+    {
+      "id": 103,
+      "nombre": "Marta",
+      "prioridad": 2
+    },
+    {
+      "id": 104,
+      "nombre": "Pedro",
+      "prioridad": 4
+    },
+    {
+      "id": 105,
+      "nombre": "Lucia",
+      "prioridad": 1
+    },
+    {
+      "id": 106,
+      "nombre": "Diego",
+      "prioridad": 5
+    },
+    {
+      "id": 107,
+      "nombre": "Sofia",
+      "prioridad": 3
+    },
+    {
+      "id": 108,
+      "nombre": "Javier",
+      "prioridad": 2
+    },
+    {
+      "id": 109,
+      "nombre": "Camila",
+      "prioridad": 4
+    },
+    {
+      "id": 110,
+      "nombre": "Andres",
+      "prioridad": 1
+    },
+    {
+      "id": 111,
+      "nombre": "Valentina",
+      "prioridad": 4
+    },
+    {
+      "id": 112,
+      "nombre": "Mateo",
+      "prioridad": 3
+    }
+  ]
+}
