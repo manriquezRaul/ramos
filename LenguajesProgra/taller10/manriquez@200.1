@@ -1,0 +1,117 @@
+module.exports = `<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Problema 4 - Registro de Equipos y Jugadores</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      margin: 24px;
+    }
+    .mensaje-resultado {
+      background-color: #ffccc4;
+      padding: 10px;
+      margin-bottom: 18px;
+      border-radius: 4px;
+    }
+    .selector-modo {
+      margin-bottom: 18px;
+    }
+    select#equipoSelect {
+      background-color: #eeeeff;
+      padding: 6px 10px;
+      font-size: 1rem;
+    }
+    .campo {
+      margin-bottom: 12px;
+    }
+    label {
+      display: block;
+      margin-bottom: 4px;
+      font-weight: bold;
+    }
+    input[type="text"] {
+      padding: 6px 8px;
+      min-width: 240px;
+    }
+    .oculto {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <h1>Crear equipo o jugador</h1>
+
+  <% if (typeof mensaje !== "undefined" && mensaje) { %>
+    <div id="mensajeResultado" class="mensaje-resultado" style="background-color: #ffccc4; padding: 10px;">
+      <%= mensaje %>
+    </div>
+  <% } %>
+
+  <% const modoActual = (typeof modoInicial !== "undefined" && modoInicial) ? modoInicial : "equipo"; %>
+
+  <div class="selector-modo">
+    <label for="tipoAccion">¿Qué deseas crear?</label>
+    <select id="tipoAccion" name="tipoAccion">
+      <option value="equipo" <%= modoActual === "equipo" ? "selected" : "" %>>Crear un equipo nuevo</option>
+      <option value="jugador" <%= modoActual === "jugador" ? "selected" : "" %>>Crear un jugador en un equipo existente</option>
+    </select>
+  </div>
+
+  <form id="formEquipo" action="/crear-equipo" method="POST">
+    <h2>Nuevo equipo</h2>
+
+    <div class="campo">
+      <label for="nombreEquipo">Nombre del equipo:</label>
+      <input type="text" id="nombreEquipo" name="nombreEquipo" required>
+    </div>
+
+    <div class="campo">
+      <label for="colorCamiseta">Color de camiseta:</label>
+      <input type="color" id="colorCamiseta" name="colorCamiseta" value="#00aa00">
+    </div>
+
+    <button type="submit">Guardar equipo</button>
+  </form>
+
+  <form id="formJugador" action="/crear-jugador" method="POST" class="oculto">
+    <h2>Nuevo jugador</h2>
+
+    <div class="campo">
+      <label for="equipoSelect">Seleccione el equipo:</label>
+      <select id="equipoSelect" name="equipoSeleccionado" required>
+        <% (equipos || []).forEach((equipo, idx) => { %>
+          <% const valorOpcion = "xopto" + String(idx + 1).padStart(2, "0"); %>
+          <option value="<%= valorOpcion %>"><%= equipo.nombre %></option>
+        <% }) %>
+      </select>
+    </div>
+
+    <div class="campo">
+      <label for="nombreJugador">Nombre del jugador:</label>
+      <input type="text" id="nombreJugador" name="nombreJugador" required>
+    </div>
+
+    <button type="submit">Guardar jugador</button>
+  </form>
+
+  <script>
+    const tipoAccion = document.getElementById("tipoAccion");
+    const formEquipo = document.getElementById("formEquipo");
+    const formJugador = document.getElementById("formJugador");
+
+    function actualizarFormulario() {
+      if (tipoAccion.value === "jugador") {
+        formJugador.classList.remove("oculto");
+        formEquipo.classList.add("oculto");
+      } else {
+        formEquipo.classList.remove("oculto");
+        formJugador.classList.add("oculto");
+      }
+    }
+
+    tipoAccion.addEventListener("change", actualizarFormulario);
+    actualizarFormulario();
+  </script>
+</body>
+</html>`;

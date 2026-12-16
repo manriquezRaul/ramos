@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Taller 8 </title>
+    <link rel="stylesheet" href="estilo2.css">
+    <script src="class.celda2.js"></script>
+    <script src="class.tablero2.js"></script>
+</head>
+<body>
+    <h3>Buscaminas </h3>
+    <div class="panel">
+        <label>Acción: </label>
+        <select id="selAccion" onchange="cambiarAccion(event)">
+            <option value="despeja" selected>Despejar</option>
+            <option value="bandera">Marcar Bandera</option>
+        </select>
+    </div>
+    <div id="tableroDiv"></div>
+
+    <script>
+        let tablero = new Tablero(15, 15);
+        tablero.creaMinasAlAzar(30);
+        tablero.creaNumerosVecinos();
+        tablero.despliega("tableroDiv");
+
+        function cambiarAccion(e) {
+            tablero.modoAccion = e.target.value;
+        }
+    </script>
+</body>
+</html>

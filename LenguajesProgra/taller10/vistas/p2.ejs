@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Problema 2</title>
+  <style>
+    .team-color {
+      width: 150px;
+      height: 30px;
+      border: 1px solid #000;
+    }
+  </style>
+</head>
+<body>
+  <h1>Equipos desde equipos.json</h1>
+
+  <% if (error) { %>
+    <p style="color: red;"><%= error %></p>
+  <% } else { %>
+    <h2>Cantidad de equipos: <%= equipos.length %></h2>
+
+    <% equipos.forEach((equipo) => { %>
+      <div style="margin-bottom: 20px;">
+    <div class="team-color" style="background-color: <%= equipo.color || 'transparent' %>;"></div>
+        <h3><%= equipo.nombre %></h3>
+        <ul>
+          <% (equipo.jugadores || []).forEach((jugador) => { %>
+            <li><%= jugador.nombre %> - <%= jugador.email %></li>
+          <% }) %>
+        </ul>
+      </div>
+    <% }) %>
+  <% } %>
+</body>
+</html>

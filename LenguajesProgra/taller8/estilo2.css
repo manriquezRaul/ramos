@@ -1,0 +1,4 @@
+body { font-family: Arial, sans-serif; margin: 20px; }
+table { border-collapse: collapse; margin-top: 10px; }
+td { width: 25px; height: 25px; border: 1px solid #999; text-align: center; font-weight: bold; background-color: #ccc; cursor: pointer; }
+.panel { margin-bottom: 10px; font-size: 14px; }

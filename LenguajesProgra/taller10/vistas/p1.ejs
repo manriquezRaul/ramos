@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Problema 1</title>
+</head>
+<body>
+  <h1>Registro de Equipos (JSON)</h1>
+
+  <form action="/" method="POST">
+    <label for="jsonTexto">Ingrese la especificación JSON:</label><br>
+    <textarea id="jsonTexto" name="jsonTexto" rows="12" cols="70" required></textarea><br><br>
+    <button type="submit">Mostrar equipos</button>
+  </form>
+
+  <% if (error) { %>
+    <p style="color: red;"><%= error %></p>
+  <% } %>
+
+  <% if (equipos) { %>
+    <h2>Cantidad de equipos: <%= equipos.length %></h2>
+·
+    <% equipos.forEach((equipo) => { %>
+      <div style="margin-bottom: 20px;">
+        <svg width="150" height="30" style="border: 1px solid #000;" aria-hidden="true">
+          <rect width="150" height="30" fill="<%= equipo.color %>"></rect>
+        </svg>
+        <h3><%= equipo.nombre %></h3>
+        <ul>
+          <% (equipo.jugadores || []).forEach((jugador) => { %>
+            <li><%= jugador.nombre %> - <%= jugador.email %></li>
+          <% }) %>
+        </ul>
+      </div>
+    <% }) %>
+  <% } %>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Taller 8 </title>
+    <link rel="stylesheet" href="estilo1.css">
+    <script src="class.celda1.js"></script>
+    <script src="class.tablero1.js"></script>
+</head>
+<body>
+    <h3>Buscaminas</h3>
+    <button onclick="tablero.despejarTodo()">Despejar Todo</button>
+    <div id="tableroDiv"></div>
+
+    <script>
+        let tablero = new Tablero(15, 15);
+        tablero.creaMinasAlAzar(30);
+        tablero.creaNumerosVecinos();
+        tablero.despliega("tableroDiv");
+    </script>
+</body>
+</html>

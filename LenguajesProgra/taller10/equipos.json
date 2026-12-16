@@ -1,0 +1,21 @@
+{
+  "equipos": [
+    {
+      "color": "#89F220",
+      "nombre": "Almas futboleras",
+      "jugadores": [
+        { "nombre": "Juan Alberto Luna", "email": "jluna@tutu.cl" },
+        { "nombre": "Ricardo Contreras", "email": "rcontreras@udec.cl" },
+        { "nombre": "Leonardo Véliz Jr.", "email": "leoveliz1988@hotmail.com" }
+      ]
+    },
+    {
+      "color": "#E4E222",
+      "nombre": "Los precarios",
+      "jugadores": [
+        { "nombre": "Mario Romero", "email": "mromero@renox.cl" },
+        { "nombre": "Tito Collipal", "email": "titocolli@zenodo.com" }
+      ]
+    }
+  ]
+}
